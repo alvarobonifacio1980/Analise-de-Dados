@@ -16,6 +16,7 @@ O portfólio reúne problemas práticos, métodos de análise, dashboards e resu
 | **Python e ETL** | [Dados clínicos e demográficos — notebook](projetos/01_ETL_EDA_Dados_Clinicos.ipynb) | Integração de fontes, valores ausentes, distribuições e possíveis valores extremos |
 | **Séries temporais** | [PETR4, Brent e OVX — notebook](projetos/02_MD_PETR4_Brent_OVX.ipynb) | Se informações externas acrescentam capacidade preditiva à volatilidade |
 | **SQL e gestão de TI** | [Gestão de Serviços de TI — SQL aplicado](sql/operacao_servicos_ti/README.md) | Como transformar chamados fictícios em indicadores de SLA, backlog, demanda e satisfação |
+| **Inteligência Tributária** | [Painel fiscal e cenários ferroviários — projeto independente](https://github.com/alvarobonifacio1980/inteligencia-tributaria) | Análise de dados públicos e indicadores tributários, conciliações, simulações de créditos, CAPEX e reforma tributária |
 
 ## Dashboards e indicadores
 
@@ -36,6 +37,14 @@ O cenário e os **1.424 chamados são totalmente fictícios**, gerados por scrip
 [**Consultar o case de SQL, suas consultas e resultados**](sql/operacao_servicos_ti/README.md) · [**Ver a interpretação das consultas**](sql/operacao_servicos_ti/RESULTADOS.md)
 
 ![Evolução mensal do volume de chamados fictícios](sql/operacao_servicos_ti/figuras/volume_mensal.svg)
+
+---
+
+## Inteligência Tributária — análise de dados aplicada
+
+Estudo independente de **inteligência fiscal e financeira para o setor ferroviário**, com integração e conciliação de informações públicas (CVM, demonstrações financeiras e DIRBI), indicadores executivos, DVA/DFC, acompanhamento de créditos e contingências e simulações gerenciais de parcelamento, CAPEX e reforma tributária. A coleta e as validações utilizam **Python/Pandas**, e o painel interativo utiliza **React e ECharts**. As hipóteses dos cenários são identificadas separadamente dos dados observados.
+
+[**Explorar painel web**](https://alvarobonifacio1980.github.io/inteligencia-tributaria/) · [**Consultar código, fontes e metodologia**](https://github.com/alvarobonifacio1980/inteligencia-tributaria)
 
 ---
 
